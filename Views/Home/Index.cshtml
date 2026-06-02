@@ -1,0 +1,41 @@
+@model IEnumerable<CoffeeShop.Models.Product>
+
+<section data-bs-version="5.1" class="header18 cid-tsEQyIZRcx mbr-fullscreen mbr-parallax-background hero-coffee" id="header18-1">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 col-lg-9 text-center text-white">
+                <h1 class="mbr-section-title mbr-fonts-style mb-3 display-1">
+                    <strong>The daily grind coffee house</strong>
+                </h1>
+                <p class="mbr-text mbr-fonts-style display-7">Where every cup is a fresh brew of perfection</p>
+                <div class="mbr-section-btn mt-3">
+                    <a class="btn btn-primary display-4" asp-controller="Products" asp-action="Shop">Shop now 🛒</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section data-bs-version="5.1" class="features3 cid-tsEY2vwh5a" id="features3-6">
+    <div class="container py-5">
+        <div class="mbr-section-head text-center">
+            <h4 class="mbr-section-title mbr-fonts-style align-center mb-0 display-2">
+                <strong>Top Selling</strong>
+            </h4>
+            <h5 class="mbr-section-subtitle mbr-fonts-style align-center mb-0 mt-2 display-5">
+                Make your mornings better with our top-selling product.
+            </h5>
+        </div>
+        <partial name="_Product"></partial>
+    </div>
+</section>
+
+<section class="py-5" style="background:#2d1f1a;color:white;">
+<div class="container">
+<div class="row text-center">
+<div class="col-md-4"><h3>Premium Coffee</h3><p>Fresh roasted beans with rich flavor.</p></div>
+<div class="col-md-4"><h3>Fast Delivery</h3><p>Hot coffee delivered quickly to your door.</p></div>
+<div class="col-md-4"><h3>Best Quality</h3><p>High quality drinks and desserts every day.</p></div>
+</div>
+</div>
+</section>

@@ -1,0 +1,11 @@
+<section class="py-5 text-center" style="min-height:70vh;background:#fffaf5;display:flex;align-items:center;">
+    <div class="container">
+        <div class="card border-0 shadow-lg rounded-4 p-5 mx-auto" style="max-width:700px;">
+            <div style="font-size:80px">☕</div>
+            <h1 class="fw-bold mt-3">Order Successful</h1>
+            <p class="lead">Thank you <strong>@ViewBag.Name</strong> for your purchase.</p>
+            <p>Your payment method: <strong>@ViewBag.Payment</strong></p>
+            <a asp-controller="Home" asp-action="Index" class="btn btn-dark mt-3 px-5 py-3">Back Home</a>
+        </div>
+    </div>
+</section>

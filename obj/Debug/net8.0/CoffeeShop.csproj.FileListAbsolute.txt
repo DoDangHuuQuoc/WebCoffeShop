@@ -1,0 +1,550 @@
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\appsettings.json
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.staticwebassets.runtime.json
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.staticwebassets.endpoints.json
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.exe
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.deps.json
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.runtimeconfig.json
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.pdb
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Humanizer.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.csproj.AssemblyReference.cache
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.AssemblyInfoInputs.cache
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.AssemblyInfo.cs
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.csproj.CoreCompileInputs.cache
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.RazorAssemblyInfo.cache
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.RazorAssemblyInfo.cs
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\scopedcss\bundle\CoffeeShop.styles.css
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.csproj.Up2Date
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\refint\CoffeeShop.dll
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.pdb
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.genruntimeconfig.cache
+C:\Users\dat20\Downloads\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\ref\CoffeeShop.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\appsettings.json
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.staticwebassets.endpoints.json
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.staticwebassets.runtime.json
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.exe
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.deps.json
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.runtimeconfig.json
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.pdb
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Azure.Core.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Azure.Identity.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Humanizer.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.CodeDom.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Memory.Data.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.csproj.AssemblyReference.cache
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.GeneratedMSBuildEditorConfig.editorconfig
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.AssemblyInfoInputs.cache
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.AssemblyInfo.cs
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.csproj.CoreCompileInputs.cache
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.MvcApplicationPartsAssemblyInfo.cache
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.RazorAssemblyInfo.cache
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.RazorAssemblyInfo.cs
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.sourcelink.json
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\scopedcss\bundle\CoffeeShop.styles.css
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.build.json
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.development.json
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\swae.build.ex.cache
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.csproj.Up2Date
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\refint\CoffeeShop.dll
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.pdb
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.genruntimeconfig.cache
+D:\WEB\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\ref\CoffeeShop.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\appsettings.json
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.staticwebassets.endpoints.json
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.staticwebassets.runtime.json
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.exe
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.deps.json
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.runtimeconfig.json
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\CoffeeShop.pdb
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Azure.Core.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Azure.Identity.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Humanizer.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.CodeDom.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Memory.Data.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.csproj.AssemblyReference.cache
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.GeneratedMSBuildEditorConfig.editorconfig
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.AssemblyInfoInputs.cache
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.AssemblyInfo.cs
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.csproj.CoreCompileInputs.cache
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.MvcApplicationPartsAssemblyInfo.cache
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.RazorAssemblyInfo.cache
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.RazorAssemblyInfo.cs
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.sourcelink.json
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\scopedcss\bundle\CoffeeShop.styles.css
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.build.json
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.development.json
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\swae.build.ex.cache
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.csproj.Up2Date
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\refint\CoffeeShop.dll
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.pdb
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\CoffeeShop.genruntimeconfig.cache
+D:\CoffeeShop_S5_Completed\CoffeeShop_S5_Completed\CoffeeShop\obj\Debug\net8.0\ref\CoffeeShop.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\appsettings.json
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\CoffeeShop.staticwebassets.runtime.json
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\CoffeeShop.staticwebassets.endpoints.json
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\CoffeeShop.exe
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\CoffeeShop.deps.json
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\CoffeeShop.runtimeconfig.json
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\CoffeeShop.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\CoffeeShop.pdb
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Humanizer.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\CoffeeShop.csproj.AssemblyReference.cache
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\CoffeeShop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\CoffeeShop.AssemblyInfoInputs.cache
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\CoffeeShop.AssemblyInfo.cs
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\CoffeeShop.csproj.CoreCompileInputs.cache
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\CoffeeShop.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\CoffeeShop.RazorAssemblyInfo.cache
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\CoffeeShop.RazorAssemblyInfo.cs
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\scopedcss\bundle\CoffeeShop.styles.css
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\CoffeeShop.csproj.Up2Date
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\CoffeeShop.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\refint\CoffeeShop.dll
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\CoffeeShop.pdb
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\CoffeeShop.genruntimeconfig.cache
+C:\Users\huuquoc\Downloads\CoffeeShop_Fixed_Final (1)\obj\Debug\net8.0\ref\CoffeeShop.dll
